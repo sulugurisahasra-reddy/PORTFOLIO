@@ -1,0 +1,45 @@
+
+body.background {
+    background: linear-gradient(to right, #667eea, #764ba2);
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+
+.main {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    width: 80%;
+    margin: auto;
+}
+
+
+.container {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+
+h3 {
+    color: #6a1bbd;
+    border-bottom: 2px solid #6a1bbd;
+    padding-bottom: 5px;
+}
+
+.formula {
+    background-color: #e8e2f3;
+    padding: 10px;
+    font-weight: bold;
+    margin-top: 10px;
+    box-shadow:-4px 0 0 purple;
+}
+
+

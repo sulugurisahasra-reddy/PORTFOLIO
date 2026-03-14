@@ -1,0 +1,25 @@
+form{
+    width:600px;
+    margin: auto;
+    background-color: rgb(195, 149, 229);
+    padding: 25px;
+    border-radius:25px ;
+    box-shadow: 5px 5px 15px pink;
+}
+h2{
+    text-align: center;
+    color: #003360;
+}
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: rgb(215, 188, 242);
+
+}
+input,textarea,select{
+    width:100%;
+    margin:5px;
+    padding:5px;
+}
+label{
+    font-weight: bolder;
+}

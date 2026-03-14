@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Passport Application</title>
+    <link rel="stylesheet" href="passport.css">
+</head>
+<body>
+    <form>
+    <h2>Passport Application Form</h2>
+    <fieldset>
+        <legend>Personal Details</legend>
+        <label>Full Name</label>
+        <input type="text" required autofocus placeholder="Enter">
+        <label>Date of birth</label>
+        <input type="date">
+        <label>Gender</label>
+        <br>
+        <input type="radio" name="gender">Male
+        <input type="radio" name="gender">Female
+        <input type="radio" name="gender">Other
+        <br>
+        <br>
+        <label>Marital Status</label>
+        <input type="text" list="Select">
+        <datalist Id="Select">
+            <option>Single</option>
+            <option>Married</option>
+        </datalist>
+    </fieldset>
+    <fieldset>
+        <legend>Contact Details</legend>
+        <label>Email</label>
+        <input type="email" required autofocus placeholder="Enter">
+        <label>Mobile Number</label>
+        <input type="enter mobile number" patter="[0-9{10}]">
+        <label>Address</label>
+        <textarea rows="5"></textarea>
+    </fieldset>
+    <fieldset>
+        <legend>Passport Details</legend>
+        <label>Types of Application</label>
+        <br>
+        <input type="radio" name="type of application">New Passport
+        <input type="radio" name="type of application">ReIssue
+        <br>
+        <br>
+        <label>Passport Booklet Type</label>
+        <br>
+        <input type="checkbox">36 Pages
+        <input type="checkbox">60 Pages
+        <br>
+        <br>
+        <label>Upload Proof</label>
+        <input type="file"></iput>
+    </fieldset>
+    <fieldset>
+        <legend>Declaration</legend>
+        <input type="checkbox">I hereby declare that the information given is true
+    </fieldset>
+    <div class="button-group">
+    <button type="submit">Submit</button>
+    <button type="reset">Clear</button>
+    </div>
+    </form>
+</body>
+</html>

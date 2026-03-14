@@ -1,0 +1,50 @@
+form{
+    width:600px;
+    margin: auto;
+    background-color: white;
+    padding: 25px;
+    border-radius:25px ;
+    box-shadow: 5px 5px 15px rgb(102, 169, 228);
+}
+h2{
+    text-align: center;
+    color: #003360;
+}
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: rgb(195, 197, 244);
+
+}
+input,textarea,select{
+    width:100%;
+    margin:5px;
+    padding:5px;
+}
+label{
+    font-weight: bolder;
+}
+input[type=radio],
+input[type=checkbox]{
+    width:auto;
+    border-radius: 10px;
+}
+legend{
+    color: #003360;
+    font-weight: bolder;
+    font-size: larger;
+}
+button{
+    margin:auto;
+    background-color:#003360;
+    color: white;
+    width:150px;
+    border-radius:10px;
+    padding:5px;
+}
+.button-group{
+    display: flex;
+    justify-content: center;
+    gap:10px;
+    margin-top:20px;
+}
+

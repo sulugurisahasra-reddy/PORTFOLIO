@@ -1,0 +1,37 @@
+body.background{
+    background-image: url("background.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+html, body{
+    height: 100%;
+    margin: 0;
+}
+.container{
+    display:flex;
+    flex-direction: row;
+    background-color: rgb(189,229,216);
+    border-radius: 20px;
+    margin: 40px;
+    max-width: 400px;
+    border: 4px;
+}
+.image-box{
+    height: 90px;
+    width: 90px;
+    padding:10px;
+    border-radius: 20px;
+}
+.menu{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+   
+   
+    gap: 1px;
+    padding:5px;
+    justify-items: center;
+}
+h1{
+    text-align: center;
+}

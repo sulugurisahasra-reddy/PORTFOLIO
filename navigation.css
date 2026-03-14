@@ -1,0 +1,24 @@
+
+
+.body-background {
+    background-image: url("KLH-Aziznagar.jpeg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: Roboto;
+    color: black;
+}
+html,body{
+    height: 100%;
+    margin:0;
+}
+nav{
+    background-color: rgb(196, 230, 230);
+    padding: 25px;
+    width: fit-content;
+    border-radius: 35px;
+    font-size: 25px;
+    font-weight: light;
+    
+}
+
